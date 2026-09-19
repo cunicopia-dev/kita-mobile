@@ -1,0 +1,36 @@
+{
+  "dependencies": {
+    "@capacitor-firebase/authentication": "^8.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.1.1",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/ios": "^8.0.0",
+    "@capacitor/keyboard": "^8.0.5",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/status-bar": "^8.0.3"
+  },
+  "description": "Capacitor iOS/Android wrapper for a kita-web app (kita \u2014 Keith's Information Technology Architecture)",
+  "license": "UNLICENSED",
+  "name": "{{app-name}}",
+  "private": true,
+  "scripts": {
+    "build:android:prod": "APP_ENV=prod scripts/build-mobile.sh android",
+    "build:ios:prod": "APP_ENV=prod scripts/build-mobile.sh ios",
+    "build:mobile": "scripts/build-mobile.sh",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npx cap sync",
+    "dev:android": "CAP_LIVE_RELOAD=1 npx cap sync android && npx cap run android",
+    "dev:ios": "CAP_LIVE_RELOAD=1 npx cap sync ios && npx cap run ios",
+    "release:android": "scripts/release/release-android.sh",
+    "release:ios": "scripts/release/release-ios.sh",
+    "version:sync": "scripts/set-version.sh"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
