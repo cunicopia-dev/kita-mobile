@@ -115,3 +115,10 @@ kita-mobile is one module of the kita federation (Keith's Information Technology
 - [kita-batch](https://github.com/cunicopia-dev/kita-batch)
 - [kita-lakehouse](https://github.com/cunicopia-dev/kita-lakehouse)
 - [kita-digest](https://github.com/cunicopia-dev/kita-digest)
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-mobile, keep the NOTICE with your copy.
+
+kita-mobile is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
